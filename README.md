@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Grammar Workshop - Interactive English Grammar Practice
 
 A comprehensive web application for ESL/EFL students to practice English grammar through interactive worksheets. Designed for self-study, it covers grammar points from A1 to C2 levels (CEFR), with exercises ranging from beginner verb tenses to advanced inversion and subjunctive structures.
@@ -14,3 +15,7 @@ Features:
 Ideal for: Students preparing for Cambridge exams (PET, FCE, CAE, CPE), teachers looking for supplementary materials, or anyone wanting to polish their English grammar.
 
 Built with PHP, Bootstrap 5, and JavaScript. Deployable on any shared hosting (e.g., InfinityFree).
+=======
+# grammar
+A comprehensive web application for ESL/EFL students to practice English grammar through interactive worksheets. Designed for self-study, it covers grammar points from A1 to C2 levels (CEFR), with exercises ranging from beginner verb tenses to advanced inversion and subjunctive structures
+>>>>>>> e92a6f101406b9dc2408b9680e58680bdb46d849
