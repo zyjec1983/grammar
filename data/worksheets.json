@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "title": "Subject Pronouns and Verb To Be",
+        "level": "a1-a2",
+        "sections": ["A", "B"],
+        "questions": [
+            {"section": "A", "type": "fill", "text": "It ___ an onion.", "answer": "is"},
+            {"section": "A", "type": "fill", "text": "They ___ friends.", "answer": "are"},
+            {"section": "B", "type": "fill", "text": "She ___ a teacher.", "answer": "is"}
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Present Simple vs Present Continuous",
+        "level": "a1-a2",
+        "sections": ["A", "B"],
+        "questions": [
+            {"section": "A", "type": "fill", "text": "She usually ___ (walk) to school.", "answer": "walks"},
+            {"section": "B", "type": "fill", "text": "Listen! The baby ___ (cry).", "answer": "is crying"}
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Past Simple of To Be",
+        "level": "a1-a2",
+        "sections": ["A", "B"],
+        "questions": [
+            {"section": "A", "type": "fill", "text": "I ___ at home yesterday.", "answer": "was"},
+            {"section": "A", "type": "fill", "text": "They ___ at the party last night.", "answer": "were"},
+            {"section": "B", "type": "choice", "text": "She ___ happy when she heard the news.", "options": ["was", "were"], "answer": "was"}
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Possessive Adjectives",
+        "level": "a1-a2",
+        "sections": ["A"],
+        "questions": [
+            {"section": "A", "type": "fill", "text": "This is ___ (I) book.", "answer": "my"},
+            {"section": "A", "type": "fill", "text": "Is that ___ (you) car?", "answer": "your"},
+            {"section": "A", "type": "choice", "text": "She loves ___ (she) dog.", "options": ["her", "his", "its"], "answer": "her"}
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Plurals and Articles",
+        "level": "a1-a2",
+        "sections": ["A", "B"],
+        "questions": [
+            {"section": "A", "type": "fill", "text": "There are three ___ (child) in the garden.", "answer": "children"},
+            {"section": "A", "type": "fill", "text": "I need ___ (a/an) umbrella.", "answer": "an"},
+            {"section": "B", "type": "choice", "text": "___ apples are delicious.", "options": ["A", "An", "The"], "answer": "The"}
+        ]
+    }
+]

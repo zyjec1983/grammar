@@ -21,15 +21,26 @@ C:.
 |   |   
 |   \---assets
 |       +---css
+|       |       bootstrap-5.3.8-dist.zip
+|       |       bootstrap.min.css
+|       |       custom.css
+|       |       litera.min.css
+|       |       slate.min.css
+|       |       
 |       \---js
+|               theme-switcher.js
+|               worksheet.js
+|               
++---routes
+|       web.php
+|       
 \---src
     +---controllers
-    |       orksheetController.php
+    |       WorkSheetController.php
     |       
     +---core
     |       Controller.php
     |       Router.php
-    |       View.php
     |       
     +---models
     |       WorksheetModel.php
@@ -41,5 +52,6 @@ C:.
         |       header.php
         |       
         \---worksheets
+                index.php
                 worksheet.php
                 
