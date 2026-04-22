@@ -1,0 +1,45 @@
+Listado de rutas de carpetas para el volumen WIN 10
+El n£mero de serie del volumen es 5264-97C1
+C:.
+|   FOLDER STRUCTURE.txt
+|   generar_arbol.bat
+|   README.md
+|   SPRINTS.docx
+|   
++---config
+|       app.php
+|       
++---data
+|       worksheets.json
+|       
++---logs
+|       .gitkeep
+|       
++---public
+|   |   .htaccess
+|   |   index.php
+|   |   
+|   \---assets
+|       +---css
+|       \---js
+\---src
+    +---controllers
+    |       orksheetController.php
+    |       
+    +---core
+    |       Controller.php
+    |       Router.php
+    |       View.php
+    |       
+    +---models
+    |       WorksheetModel.php
+    |       
+    \---views
+        +---layouts
+        |       aside.php
+        |       footer.php
+        |       header.php
+        |       
+        \---worksheets
+                worksheet.php
+                
