@@ -1,15 +1,15 @@
 <!-- Desktop sidebar (visible on lg and up) -->
-<nav class="col-lg-3 d-none d-lg-block bg-light sidebar">
+<nav class="col-lg-3 d-none d-lg-block sidebar">
     <div class="position-sticky pt-3">
         <h6 class="sidebar-heading">Worksheets (<?php echo strtoupper($currentLevel); ?>)</h6>
         <ul class="nav flex-column">
             <?php foreach ($worksheets as $ws): ?>
                 <li class="nav-item">
-                    <a class="nav-link <?php echo (isset($_GET['id']) && $_GET['id'] == $ws['id']) ? 'active fw-bold' : ''; ?>" 
-   href="<?php echo BASE_URL; ?>worksheet?id=<?php echo $ws['id']; ?>">
-    <?php echo htmlspecialchars($ws['title']); ?>
-    <span class="completion-badge" data-id="<?php echo $ws['id']; ?>"></span>
-</a>
+                    <a class="nav-link <?php echo (isset($_GET['id']) && $_GET['id'] == $ws['id']) ? 'active fw-bold' : ''; ?>"
+                        href="<?php echo BASE_URL; ?>worksheet?id=<?php echo $ws['id']; ?>">
+                        <?php echo htmlspecialchars($ws['title']); ?>
+                        <span class="completion-badge" data-id="<?php echo $ws['id']; ?>"></span>
+                    </a>
                 </li>
             <?php endforeach; ?>
         </ul>
@@ -28,11 +28,11 @@
         <ul class="nav flex-column">
             <?php foreach ($worksheets as $ws): ?>
                 <li class="nav-item">
-                    <a class="nav-link <?php echo (isset($_GET['id']) && $_GET['id'] == $ws['id']) ? 'active fw-bold' : ''; ?>" 
-   href="<?php echo BASE_URL; ?>worksheet?id=<?php echo $ws['id']; ?>">
-    <?php echo htmlspecialchars($ws['title']); ?>
-    <span class="completion-badge" data-id="<?php echo $ws['id']; ?>"></span>
-</a>
+                    <a class="nav-link <?php echo (isset($_GET['id']) && $_GET['id'] == $ws['id']) ? 'active fw-bold' : ''; ?>"
+                        href="<?php echo BASE_URL; ?>worksheet?id=<?php echo $ws['id']; ?>">
+                        <?php echo htmlspecialchars($ws['title']); ?>
+                        <span class="completion-badge" data-id="<?php echo $ws['id']; ?>"></span>
+                    </a>
                 </li>
             <?php endforeach; ?>
         </ul>
@@ -41,7 +41,7 @@
 
 <script>
     // Update completion badges from localStorage (works for both desktop and offcanvas)
-    document.addEventListener('DOMContentLoaded', function () {
+    document.addEventListener('DOMContentLoaded', function() {
         if (typeof window.GrammarProgress !== 'undefined') {
             const badges = document.querySelectorAll('.completion-badge');
             badges.forEach(badge => {

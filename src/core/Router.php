@@ -26,7 +26,8 @@ class Router
             if ($_SERVER['REQUEST_METHOD'] !== $route['method']) {
                 continue;
             }
-            // Simple exact match (we'll keep using query strings for id and level)
+
+            // ***** Simple exact match using query strings for id and level *****
             if ($route['route'] === $uri) {
                 call_user_func($route['callback']);
                 return;

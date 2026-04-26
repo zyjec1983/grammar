@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($title ?? 'Grammar Workshop'); ?></title>
     <link id="theme-stylesheet" rel="stylesheet" href="<?php echo ASSETS_URL; ?>/css/litera.min.css">
-    <link href="<?php echo ASSETS_URL; ?>/css/custom.css" rel="stylesheet">
+    <link href="<?php echo ASSETS_URL; ?>/css/custom.css" rel="stylesheet">    
 </head>
 <body>
 

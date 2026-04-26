@@ -6,10 +6,12 @@
         "sections": ["A", "B"],
         "questions": [
             {"section": "A", "type": "fill", "text": "It ___ an onion.", "answer": "is"},
-            {"section": "A", "type": "fill", "text": "They ___ friends.", "answer": "are"},
+            {"section": "A", "type": "fill", "text": "They ___ friends.", "answer": "are"},            
+            {"section": "A", "type": "choice", "text": "I ___ a teacher.", "options": ["am", "is", "are"], "answer": "am"},
             {"section": "B", "type": "fill", "text": "She ___ a teacher.", "answer": "is"}
         ]
     },
+
     {
         "id": 2,
         "title": "Present Simple vs Present Continuous",

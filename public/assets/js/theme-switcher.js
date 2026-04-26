@@ -5,26 +5,24 @@
  */
 
 (function() {
-    const THEME_KEY = 'grammar_theme';
-   const THEMES = {
-    litera: '/grammar/public/assets/css/litera.min.css',
-    slate: '/grammar/public/assets/css/slate.min.css'
-};
+    const THEMES = {
+        litera: 'https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/litera/bootstrap.min.css',
+        slate:  'https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/slate/bootstrap.min.css'
+    };
+    const STORAGE_KEY = 'grammar_theme';
 
     function setTheme(theme) {
-        let link = document.getElementById('theme-stylesheet');
-        if (!link) {
-            link = document.createElement('link');
-            link.id = 'theme-stylesheet';
-            link.rel = 'stylesheet';
-            document.head.appendChild(link);
+        const link = document.getElementById('theme-stylesheet');
+        if (link) {
+            link.href = THEMES[theme];
         }
-        link.href = THEMES[theme];
-        localStorage.setItem(THEME_KEY, theme);
+        // This line is CRITICAL for the CSS rules above to work
+        document.documentElement.setAttribute('data-bs-theme', theme === 'slate' ? 'dark' : 'light');
+        localStorage.setItem(STORAGE_KEY, theme);
     }
 
     function getStoredTheme() {
-        return localStorage.getItem(THEME_KEY) || 'litera';
+        return localStorage.getItem(STORAGE_KEY) || 'litera';
     }
 
     window.toggleTheme = function() {
@@ -33,6 +31,5 @@
         setTheme(next);
     };
 
-    // Apply stored theme on load
     setTheme(getStoredTheme());
 })();

@@ -1,29 +1,34 @@
+<!-- Location: grammar\src\views\worksheets\worksheet.php -->
+
 <main class="col-lg-9">
     <h2><?php echo htmlspecialchars($worksheet['title']); ?></h2>
 
-    <!-- Tabs navigation -->
+    <!-- ********** Tabs navigation ********** -->
     <ul class="nav nav-tabs" id="worksheetTabs" role="tablist">
         <?php foreach ($worksheet['sections'] as $index => $section): ?>
             <li class="nav-item" role="presentation">
-                <button class="nav-link <?php echo $index === 0 ? 'active' : ''; ?>" 
-                        id="tab-<?php echo $section; ?>" 
-                        data-bs-toggle="tab" 
-                        data-bs-target="#section-<?php echo $section; ?>" 
-                        type="button" role="tab">
+                <button class="nav-link <?php echo $index === 0 ? 'active' : ''; ?>"
+                    id="tab-<?php echo $section; ?>"
+                    data-bs-toggle="tab"
+                    data-bs-target="#section-<?php echo $section; ?>"
+                    type="button" role="tab">
                     Section <?php echo $section; ?>
                 </button>
             </li>
         <?php endforeach; ?>
     </ul>
 
-    <!-- Tab panes -->
+    <!-- ********** Tab panes ********** -->
     <div class="tab-content mt-3">
         <?php foreach ($worksheet['sections'] as $index => $section): ?>
-            <div class="tab-pane <?php echo $index === 0 ? 'active' : ''; ?>" 
-                 id="section-<?php echo $section; ?>" role="tabpanel">
-                <form method="post" action="worksheet?id=<?php echo $worksheet['id']; ?>" class="section-form" data-section="<?php echo $section; ?>">
+            <div class="tab-pane <?php echo $index === 0 ? 'active' : ''; ?>"
+                id="section-<?php echo $section; ?>" role="tabpanel">
+
+                <form method="post" action="<?php echo BASE_URL; ?>worksheet?id=<?php echo $worksheet['id']; ?>" class="section-form" data-section="<?php echo $section; ?>">
+                    <input type="hidden" name="submitted_section" value="<?php echo $section; ?>">
+
                     <?php
-                    $sectionQuestions = array_filter($worksheet['questions'], function($q) use ($section) {
+                    $sectionQuestions = array_filter($worksheet['questions'], function ($q) use ($section) {
                         return $q['section'] == $section;
                     });
                     foreach ($sectionQuestions as $idx => $q):
@@ -57,17 +62,15 @@
         <?php endforeach; ?>
     </div>
 
-    <!-- Overall score display -->
-    <?php if ($results): ?>
+     <!-- ********** Overall score display ********** -->
+    <?php if ($results && isset($results['section'])): ?>
         <div class="alert alert-info mt-3">
-            <strong>Score:</strong> <?php echo $results['total_percent']; ?>% (<?php echo $results['total_correct']; ?>/<?php echo $results['total_questions']; ?>)
-            <ul>
-                <?php foreach ($results['sections'] as $section => $data): ?>
-                    <li>Section <?php echo $section; ?>: <?php echo $data['percent']; ?>% (<?php echo $data['correct']; ?>/<?php echo $data['total']; ?>)</li>
-                <?php endforeach; ?>
-            </ul>
+            <strong>Section <?php echo $results['section']; ?> Score:</strong> <?php echo $results['percent']; ?>% (<?php echo $results['correct']; ?>/<?php echo $results['total']; ?>)
         </div>
     <?php endif; ?>
+
+   
+    
 </main>
 
 <!-- Include worksheet JS for progress tracking -->
